@@ -1,6 +1,6 @@
 <b>[Tiếng việt]</b>
 
-#####1. [Tích hợp hệ thống tài khoản](wiki/Tích-hợp-hệ-thống-tài-khoản)
+#####1. [Tích hợp hệ thống tài khoản](https://github.com/InGameVietnam/Android-InGameSDKLib/wiki/Tích-hợp-hệ-thống-tài-khoản)
 #####2. [Tích hợp hệ thống thanh toán](wiki/Tích-hợp-hệ-thống-thanh-toán)
 
 <b>[English]</b>
